@@ -1,0 +1,6 @@
+site_name: web
+site_description: "web"
+nav:
+  - Overview: index.md
+plugins:
+  - techdocs-core

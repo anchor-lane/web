@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: web
+  description: "web"
+  annotations:
+    github.com/project-slug: dev-forge-tiger/web
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: web
+    argocd/app-name: web-dev
+  tags: [react, vite, typescript]
+  links:
+    - url: https://web.dev.forge.localtest.me
+      title: App (dev)
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:platform
+  system: forge
+  consumesApis: [orders-api-api]

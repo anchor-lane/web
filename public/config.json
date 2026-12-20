@@ -1,0 +1,7 @@
+{
+  "oidc": {
+    "issuerUrl": "https://keycloak.forge.localtest.me/realms/forge",
+    "clientId": "web"
+  },
+  "apiBaseUrl": "https://orders-api.dev.forge.localtest.me"
+}
