@@ -4,7 +4,7 @@ metadata:
   name: web
   description: "web"
   annotations:
-    github.com/project-slug: dev-forge-tiger/web
+    github.com/project-slug: anchor-lane/web
     backstage.io/techdocs-ref: dir:.
     backstage.io/kubernetes-id: web
     argocd/app-name: web-dev
