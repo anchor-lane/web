@@ -1,4 +1,4 @@
-# Defaults for web. The GitOps repo (anchor-lane/forge-gitops,
+# Defaults for web. The GitOps repo (anchor-lane/gitops,
 # <env>/web/values.yaml) overrides image.tag, ingress.host, oidc and api per
 # environment; see the service contract, "Helm chart values" (frontend templates: ADR 0009).
 
