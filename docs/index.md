@@ -12,7 +12,7 @@ system.
 |---|---|---|
 | dev | <https://web.dev.forge.localtest.me> | `platform-dev` |
 
-Deployments are driven by Argo CD from `dev-forge-tiger/forge-gitops` (`dev/web/`).
+Deployments are driven by Argo CD from `anchor-lane/forge-gitops` (`dev/web/`).
 CI writes the image tag there after every build on `main`. New versions roll out as an Argo
 Rollouts canary: half of the pods first, a 30 s pause, then all of them.
 
@@ -44,7 +44,7 @@ so one image runs in every environment:
 | `oidc.clientId` | `oidc.clientId` | Keycloak client ID (`web`) |
 | `api.baseUrl` | `apiBaseUrl` | Origin of the backend service; empty for none |
 
-Change them in `dev-forge-tiger/forge-gitops` (`<env>/web/values.yaml`); the
+Change them in `anchor-lane/forge-gitops` (`<env>/web/values.yaml`); the
 change rolls out like a new image.
 
 ## Calling a backend service

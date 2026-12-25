@@ -39,8 +39,8 @@ curl 127.0.0.1:8080/healthz   # nginx listens on IPv4
 
 Push to `main`. The CI workflow (`.github/workflows/ci.yml`, the platform's reusable pipeline)
 lints, tests, builds and scans the image, pushes and signs it in
-`ghcr.io/dev-forge-tiger/web` and bumps `image.tag` in
-`dev-forge-tiger/forge-gitops` (`dev/web/values.yaml`). Argo CD then syncs the
+`ghcr.io/anchor-lane/web` and bumps `image.tag` in
+`anchor-lane/forge-gitops` (`dev/web/values.yaml`). Argo CD then syncs the
 Helm chart in `charts/web/` to namespace `platform-dev`:
 <https://web.dev.forge.localtest.me>.
 
