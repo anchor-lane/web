@@ -2,7 +2,7 @@
 
 web
 
-A React 19 + Vite single-page app in TypeScript, created from the Forge `react-app` golden path.
+A React 19 + Vite single-page app in TypeScript, created from the Anchorlane `react-app` golden path.
 Owner: `platform`. Docs: TechDocs in the portal (`docs/`).
 
 ## Run locally
@@ -42,7 +42,7 @@ lints, tests, builds and scans the image, pushes and signs it in
 `ghcr.io/anchor-lane/web` and bumps `image.tag` in
 `anchor-lane/gitops` (`dev/web/values.yaml`). Argo CD then syncs the
 Helm chart in `charts/web/` to namespace `platform-dev`:
-<https://web.dev.forge.localtest.me>.
+<https://web.dev.anchor.localtest.me>.
 
 To release to prod, run the `promote` workflow (Actions tab). It opens a pull request in the
 GitOps repo; merging it is the release. Check `api.baseUrl` in that pull request: it must point
@@ -61,5 +61,5 @@ at the prod backend.
 | `charts/web/` | Helm chart: Rollout (canary), Service, Ingress, HPA, ConfigMap (`/config.json`) |
 | `test/` | Vitest + Testing Library |
 
-The app follows the Forge service contract's port, probes, Kubernetes and catalog parts; keep
+The app follows the Anchorlane service contract's port, probes, Kubernetes and catalog parts; keep
 those as they are so probes, ingress and the catalog keep working.

@@ -2,15 +2,15 @@
 
 web
 
-Created from the Forge `react-app` golden path: a React 19 + Vite single-page app, built to
-static files and served by nginx. Owned by `platform`, part of the `forge`
+Created from the Anchorlane `react-app` golden path: a React 19 + Vite single-page app, built to
+static files and served by nginx. Owned by `platform`, part of the `anchor`
 system.
 
 ## Environments
 
 | Environment | URL | Namespace |
 |---|---|---|
-| dev | <https://web.dev.forge.localtest.me> | `platform-dev` |
+| dev | <https://web.dev.anchor.localtest.me> | `platform-dev` |
 
 Deployments are driven by Argo CD from `anchor-lane/gitops` (`dev/web/`).
 CI writes the image tag there after every build on `main`. New versions roll out as an Argo
@@ -27,10 +27,10 @@ Rollouts canary: half of the pods first, a 30 s pause, then all of them.
 
 ## Sign-in
 
-Users log in with Keycloak (realm `forge`) using the authorization code flow with PKCE (S256).
+Users log in with Keycloak (realm `anchor`) using the authorization code flow with PKCE (S256).
 The Keycloak client `web` is public (no secret in the browser) and allows the
-redirect URIs `https://web.dev.forge.localtest.me/auth/callback` (login) and
-`https://web.dev.forge.localtest.me/` (after logout). Tokens are kept in
+redirect URIs `https://web.dev.anchor.localtest.me/auth/callback` (login) and
+`https://web.dev.anchor.localtest.me/` (after logout). Tokens are kept in
 `sessionStorage` and renewed with the refresh token.
 
 ## Runtime configuration
