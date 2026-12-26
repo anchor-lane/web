@@ -10,11 +10,11 @@ metadata:
     argocd/app-name: web-dev
   tags: [react, vite, typescript]
   links:
-    - url: https://web.dev.forge.localtest.me
+    - url: https://web.dev.anchor.localtest.me
       title: App (dev)
 spec:
   type: website
   lifecycle: experimental
   owner: group:platform
-  system: forge
+  system: anchor
   consumesApis: [orders-api-api]

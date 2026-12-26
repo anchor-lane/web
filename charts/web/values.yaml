@@ -13,25 +13,25 @@ imagePullSecrets:
   - name: ghcr-pull
 
 # app.kubernetes.io/part-of
-system: forge
+system: anchor
 
 service:
   port: 80
 
 ingress:
   enabled: true
-  host: web.dev.forge.localtest.me
-  clusterIssuer: forge-local-ca
+  host: web.dev.anchor.localtest.me
+  clusterIssuer: anchor-local-ca
 
 # Runtime config served as /config.json (ConfigMap <name>-config): one image, every environment.
 oidc:
-  issuerUrl: https://keycloak.forge.localtest.me/realms/forge
+  issuerUrl: https://keycloak.anchor.localtest.me/realms/anchor
   clientId: web    # public Keycloak client the browser logs in with
 
 api:
   # Origin of the backend service the app calls with the user's token; "" for none.
   # The promotion PR to prod must point this at the prod service.
-  baseUrl: "https://orders-api.dev.forge.localtest.me"
+  baseUrl: "https://orders-api.dev.anchor.localtest.me"
 
 resources:
   requests:
@@ -49,7 +49,7 @@ resources:
 #   3. analysis, only if enabled (see below);
 #   4. promotion to 100 %.
 # Readiness probes gate every step. A static site has no /metrics, so the platform's
-# forge-http-health analysis (contract metrics) would always pass on "no data"; it is off.
+# anchor-http-health analysis (contract metrics) would always pass on "no data"; it is off.
 # Enable it with a ClusterAnalysisTemplate that fits a static site, for example one built on
 # Traefik's per-service metrics, given the args service-name=<chart name> and namespace.
 rollout:
